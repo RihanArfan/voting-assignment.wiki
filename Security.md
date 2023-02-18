@@ -32,3 +32,5 @@ However, all the application would need to hold if it was properly built for a p
 National insurance, passport and all residents of a country would be held by separate systems which this application would rely on. This keeps data in a singular place so there is a source of truth and nothing to keep in sync, and reduces attack vectors. All the application is concerned about is user IDs.
 
 The UK Government have a single-sign-on service for digital identity already, and a separate system to validate identity with national insurance or passport. I presume other countries would have a similar solution in place.
+
+The project only asks for a token, but for added security the post code could also be requested while signing in to greatly prevent the chance of brute-force.
