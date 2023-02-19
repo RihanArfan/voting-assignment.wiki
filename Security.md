@@ -10,7 +10,7 @@ To authenticate votes, what I settled on is a unique token/password per user per
 
 After entering a token, a user must enter ID such as their passport or national insurance number. After successful validation, they are then able to vote for a party.
 
-# GDPR
+# Data
 
 In a production setting, all details regarding a user would be handled by a separate microservice and database. Due to time constrains and to reduce complexity for a proof-of-concept assignment, I have decided to contain all data, including what would be sensitive user, in a single database.
 
